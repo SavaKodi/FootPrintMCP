@@ -1,0 +1,1 @@
+# Configuration package for WMS Context API
